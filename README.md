@@ -1,16 +1,19 @@
-# React + Vite
+# Meu Perfil Musical & Estudos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web desenvolvida em **React** com **Vite** e **Bootstrap** para apresentar o perfil musical, a rotina de estudos e um gerador interativo de dicas de foco.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Cabeçalho e Rodapé:** identificação do projeto e tecnologias utilizadas.
+- **Cartão de Perfil:** apresentação do perfil musical (batidas calmas e faixas energizadas para foco) e da rotina de estudos em programação, banco de dados e desenvolvimento web.
+- **Dica de foco interativa:** botão **Nova dica** que alterna entre 10 frases motivacionais usando `useState` do React.
 
-## React Compiler
+## Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Bootstrap
 
-## Expanding the ESLint configuration
+## Autor
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Luigi Prudêncio Hora** — Técnico em Informática (Colégio Técnico de Bom Jesus, Turma 3° "B", Módulo V)
